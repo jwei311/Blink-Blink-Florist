@@ -1,0 +1,249 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#f8f4ee">
+
+    <title>Flower Collection | Blink Blink Florist · Butterworth</title>
+    <meta name="description" content="Explore the flower collection at Blink Blink Florist, Butterworth. Browse hand bouquets, bridal florals, event flowers and soap flowers.">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://jwei311.github.io/florist-demo/blinkblinkflorist/products.html">
+
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Blink Blink Florist">
+    <meta property="og:title" content="The Flower Edit | Blink Blink Florist">
+    <meta property="og:description" content="Discover thoughtfully arranged flowers for every little moment.">
+    <meta property="og:url" content="https://jwei311.github.io/florist-demo/blinkblinkflorist/products.html">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="css/styles.css">
+
+    <!-- Supabase Library -->
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+</head>
+
+<body>
+
+<!-- Announcement -->
+<div class="announcement">
+    Thoughtfully made florals · Penang · Message us to enquire
+</div>
+
+
+<!-- Navigation -->
+<header>
+    <nav class="nav">
+
+        <a class="brand" href="index.html#home" aria-label="Blink Blink Florist home">
+            <img
+                class="brand-logo"
+                src="https://zwgoniphppyqxrhypwye.supabase.co/storage/v1/object/public/asset/logo.jpg"
+                alt="Blink Blink Florist"
+            >
+        </a>
+
+
+        <div class="navlinks" id="navlinks">
+            <a href="index.html#home">Home</a>
+            <a href="index.html#collections">Collections</a>
+            <a href="index.html#story">Our story</a>
+            <a href="products.html">Products</a>
+            <a href="index.html#contact">Contact</a>
+        </div>
+
+        <a class="nav-cta" href="https://wa.me/60127217991" target="_blank" rel="noopener">
+            WhatsApp us ↗
+        </a>
+
+        <button class="menu-toggle" id="menuToggle" aria-label="Open menu">
+            ☰
+        </button>
+
+    </nav>
+</header>
+
+
+<main>
+
+    <!-- Product Catalogue -->
+    <section class="section catalogue" id="flowers">
+
+        <div class="section-inner">
+
+            <!-- Editorial Header -->
+            <div class="section-head">
+                <div class="eyebrow">Thoughtfully made, beautifully arranged</div>
+
+                <h2>The Flower <em>Edit.</em></h2>
+
+                <p>
+                    A little collection of blooms for every occasion,
+                    every feeling and every special moment.
+                </p>
+            </div>
+
+
+            <!-- Catalogue Heading -->
+            <div class="catalogue-top">
+
+                <div>
+                    <div class="eyebrow">Find something lovely</div>
+                    <h2>Our <em>collection.</em></h2>
+                </div>
+
+            </div>
+
+
+            <!-- Category Filters -->
+            <div class="filters" id="filters">
+
+                <button class="filter active" data-filter="all">
+                    All flowers
+                </button>
+
+                <button class="filter" data-filter="grand-opening">
+                    Grand Opening
+                </button>
+
+                <button class="filter" data-filter="wedding-car">
+                    Wedding Car
+                </button>
+
+                <button class="filter" data-filter="soap-flower">
+                    Soap Flower
+                </button>
+
+                <!-- Search -->
+                <div class="search-wrap">
+                    <input
+                        id="search"
+                        type="search"
+                        placeholder="Search the collection..."
+                        aria-label="Search flowers"
+                    >
+                </div>
+
+            </div>
+
+
+            
+
+
+            <!-- Product Grid -->
+            <div class="product-grid" id="productGrid" aria-live="polite">
+
+                <p class="catalogue-message" id="productStatus">
+                    Loading flowers...
+                </p>
+
+            </div>
+
+
+            <!-- Empty State -->
+            <div class="empty" id="empty">
+                No matching arrangements found. Try another search.
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Contact CTA -->
+    <section class="contact">
+
+        <div class="eyebrow">Something special in mind?</div>
+
+        <h2>
+            Let's create something
+            <em>beautiful.</em>
+        </h2>
+
+        <p>
+            Have a specific flower, colour or arrangement in mind?
+            Tell us what you're looking for and we'll be happy to help.
+        </p>
+
+        <a
+            class="button"
+            href="https://wa.me/60127217991"
+            target="_blank"
+            rel="noopener"
+        >
+            Chat with us on WhatsApp ↗
+        </a>
+
+    </section>
+
+</main>
+
+
+<!-- Footer -->
+<footer>
+
+    <div class="footer-inner">
+
+        <div>
+            <div class="footer-brand">blink blink florist.</div>
+
+            <p>
+                Flowers for every little moment.<br>
+                Thoughtfully arranged with love in Penang.
+            </p>
+        </div>
+
+
+        <div>
+            <h4>Say hello</h4>
+
+            <p>Penang, Malaysia</p>
+
+            <p>
+                <a href="https://wa.me/60127217991">
+                    WhatsApp: 012-721 7991
+                </a>
+            </p>
+
+            <p>
+                <a href="https://www.instagram.com/blinkblink_florist/" target="_blank" rel="noopener">
+                    Instagram: @blinkblink_florist
+                </a>
+            </p>
+        </div>
+
+
+        <div>
+            <h4>Find your way</h4>
+
+            <p><a href="index.html#home">Home</a></p>
+            <p><a href="index.html#collections">Collections</a></p>
+            <p><a href="products.html">Products</a></p>
+            <p><a href="index.html#contact">Contact & enquiries</a></p>
+        </div>
+
+    </div>
+
+
+    <div class="footer-bottom">
+        <span>© 2026 Blink Blink Florist · Demo website</span>
+        <span>Made with a little love ✿</span>
+    </div>
+
+</footer>
+
+
+<!-- Scripts -->
+<script src="js/supabase.js"></script>
+<script src="js/products.js"></script>
+<script src="js/main.js"></script>
+
+</body>
+</html>
